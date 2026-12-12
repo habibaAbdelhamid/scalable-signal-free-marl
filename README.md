@@ -4,7 +4,7 @@ Code for the paper *Scalable padding-free networked multi-agent reinforcement le
 
 ## About this repository
 
-This repository is a code-only snapshot extracted from our private development repository, at the version used to produce the paper's results. The development history and unrelated work in progress are not included, which is why the history starts with a single commit. Trained checkpoints and evaluation records are not included; they are available from the corresponding author on reasonable request.
+This repository is a code-only snapshot extracted from our private development repository, at the version used to produce the paper's results. The development history and unrelated work in progress are not included, which is why the history starts with a single commit. Trained checkpoints and evaluation records are not included here; they are published in a versioned archive on Zenodo, DOI [10.5281/zenodo.25096301](https://doi.org/10.5281/zenodo.25096301) (CC BY 4.0): the checkpoints of every reported policy (weights only), the per-realization evaluation records behind every table and figure, the SUMO scenario files and the exact seed lists. The archive's README maps each table and figure to its files and states the commit of this repository that evaluates them.
 
 ## Contents
 
